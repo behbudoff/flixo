@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>FLIXO — televizor üçün tətbiq</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:#060a18;color:#f4f6fb;font-family:system-ui,Segoe UI,Arial,sans-serif;text-align:center;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.bg{background:radial-gradient(ellipse at 50% 0,#14265c 0,#060a18 65%)}
+.beam{position:absolute;top:-10vh;width:34vw;height:120vh;background:linear-gradient(rgba(96,165,250,.34),transparent 80%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);transform-origin:50% 0;animation:beam 9s ease-in-out infinite alternate}
+.beam.l{left:-6vw;--from:-34deg;--to:-12deg}.beam.r{right:-6vw;--from:34deg;--to:12deg;animation-duration:11s}
+.film{position:absolute;left:-10%;width:120%;height:74px;opacity:.28;background:repeating-linear-gradient(90deg,#60a5fa 0 14px,transparent 14px 30px) 0 6px/100% 9px repeat-x,repeating-linear-gradient(90deg,#60a5fa 0 14px,transparent 14px 30px) 0 59px/100% 9px repeat-x,repeating-linear-gradient(90deg,transparent 0 8px,#1d4ed8 8px 112px,transparent 112px 120px) 0 21px/100% 32px repeat-x,#0b1330;animation:roll 6s linear infinite}
+.film.top{top:1vh;transform:rotate(-3deg)}.film.bot{bottom:1vh;transform:rotate(3deg);animation-direction:reverse}
+.obj{position:absolute;overflow:visible;opacity:.45;width:clamp(70px,13vw,190px)}
+.r1{left:3vw;top:20vh}.r2{right:2vw;bottom:16vh}.clap{right:5vw;top:19vh}.pop{left:5vw;bottom:15vh}
+.spin{animation:spin 7s linear infinite,drift 6s ease-in-out infinite alternate}.r2{animation-direction:reverse,alternate-reverse}.sway{animation:sway 2.6s ease-in-out infinite alternate}
+.lid{transform-origin:8px 34px;animation:clap 1.8s ease-in infinite}
+.kern{animation:kern 1.8s ease-out infinite}
+@media (max-width:900px){.obj{opacity:.14}}
+@keyframes beam{from{transform:rotate(var(--from))}to{transform:rotate(var(--to))}}
+@keyframes roll{to{background-position:240px 6px,240px 59px,240px 21px,0 0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drift{from{margin:-28px 0 0}to{margin:28px 0 0}}
+@keyframes clap{0%,45%,100%{transform:rotate(0)}70%{transform:rotate(-24deg)}80%{transform:rotate(0)}}
+@keyframes kern{0%{transform:translateY(8px);opacity:0}25%{opacity:1}100%{transform:translateY(-46px);opacity:0}}
+@keyframes sway{from{transform:translateY(14px) rotate(-13deg)}to{transform:translateY(-26px) rotate(13deg)}}
+.bg b{position:absolute;bottom:-40px;width:0;height:0;border-left:18px solid #38bdf8;border-top:11px solid transparent;border-bottom:11px solid transparent;opacity:0;animation:up 12s linear infinite}
+main{max-width:1100px;margin:0 auto;padding:calc(6vh + 70px) 24px 100px}
+.logo{width:min(640px,94%);animation:in .9s ease both,float 5s ease-in-out 1s infinite}
+h1{font-size:clamp(26px,4.2vw,52px);margin:5vh 0 12px;animation:in .9s .2s ease both}
+.sub{font-size:clamp(16px,1.8vw,22px);color:#b8c0d8;animation:in .9s .35s ease both}
+.btn{display:inline-block;margin-top:4vh;padding:22px 56px;border-radius:60px;background:linear-gradient(90deg,#2563eb,#06b6d4);color:#fff;font-size:clamp(20px,2.4vw,30px);font-weight:800;text-decoration:none;outline:none;border:4px solid transparent;animation:in .9s .5s ease both,pulse 2.2s 1.5s infinite}
+.btn:hover,.btn:focus{border-color:#fff}
+ul,ol{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:5vh}
+li{flex:1 1 220px;max-width:300px;background:#111a36;border:1px solid #2b3a66;border-radius:18px;padding:20px;font-size:clamp(15px,1.4vw,18px);animation:in .9s .65s ease both}
+li strong{display:block;color:#38bdf8;font-size:1.25em;margin-bottom:6px}
+h2{margin-top:6vh;font-size:clamp(20px,2.4vw,30px)}
+footer{margin-top:6vh;color:#7f89a6;font-size:14px}footer a{color:#38bdf8}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(56,189,248,.7)}100%{box-shadow:0 0 0 28px rgba(56,189,248,0)}}
+@keyframes up{10%{opacity:.5}90%{opacity:.2}to{transform:translateY(-110vh) rotate(40deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<div class="bg" aria-hidden="true"><div class="beam l"></div><div class="beam r"></div><div class="film top"></div><div class="film bot"></div><svg class="obj spin r1" viewBox="0 0 100 100" fill="none" stroke="#38bdf8" stroke-width="2.5"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="7"/><circle cx="77.0" cy="50.0" r="11"/><circle cx="63.5" cy="73.4" r="11"/><circle cx="36.5" cy="73.4" r="11"/><circle cx="23.0" cy="50.0" r="11"/><circle cx="36.5" cy="26.6" r="11"/><circle cx="63.5" cy="26.6" r="11"/></svg><svg class="obj spin r2" viewBox="0 0 100 100" fill="none" stroke="#38bdf8" stroke-width="2.5"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="7"/><circle cx="77.0" cy="50.0" r="11"/><circle cx="63.5" cy="73.4" r="11"/><circle cx="36.5" cy="73.4" r="11"/><circle cx="23.0" cy="50.0" r="11"/><circle cx="36.5" cy="26.6" r="11"/><circle cx="63.5" cy="26.6" r="11"/></svg><svg class="obj sway clap" viewBox="0 0 100 90" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"><rect x="8" y="34" width="84" height="50" rx="5"/><path d="M20 52 H80 M20 68 H60"/><path class="lid" d="M8 34 L4 18 L86 2 L90 18 Z M24 14 L36 28 M44 10 L56 24 M64 6 L76 20"/></svg><svg class="obj sway pop" viewBox="0 0 100 110" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linejoin="round"><path d="M22 46 L32 104 H68 L78 46 Z M41 46 L44 104 M59 46 L56 104"/><path d="M20 46 C8 36 18 20 31 27 C30 10 50 6 55 20 C66 8 84 18 74 30 C90 30 90 46 78 46 Z"/><circle class="kern" cx="34" cy="26" r="6" style="animation-delay:0s"/><circle class="kern" cx="50" cy="26" r="6" style="animation-delay:0.5s"/><circle class="kern" cx="66" cy="26" r="6" style="animation-delay:1s"/><circle class="kern" cx="42" cy="26" r="6" style="animation-delay:1.4s"/></svg><b style="left:8%"></b><b style="left:27%;animation-delay:4s"></b><b style="left:70%;animation-delay:2s"></b><b style="left:92%;animation-delay:7s"></b></div>
+<main>
+<img class="logo" src="logo.png?v=2" alt="FLIXO by BEHBUDOV">
+<h1>FLIXO-ya xoş gəlmisiniz!</h1>
+<p class="sub">Televizorunuz üçün YouTube videoları — rahat və reklamsız.</p>
+<a class="btn" href="FLIXO.apk" download autofocus>⬇ Yüklə</a>
+<ul>
+<li><strong>Reklamsız</strong>Videolar fasiləsiz oynayır</li>
+<li><strong>Uşaqlar üçün</strong>Azərbaycan dilində cizgi filmləri</li>
+<li><strong>Öz profiliniz</strong>Hesabınıza daxil olun, abunəlikləriniz sizinlədir</li>
+</ul>
+<h2>Televizora necə quraşdırmalı?</h2>
+<ol>
+<li><strong>1</strong>Televizorda «Downloader» tətbiqini və ya brauzeri açın</li>
+<li><strong>2</strong>Ünvanı yazın: <b>behbudov.ru/flixo</b></li>
+<li><strong>3</strong>«Yüklə» düyməsini basın</li>
+<li><strong>4</strong>«Naməlum mənbələr»ə icazə verin və «Quraşdır» seçin</li>
+</ol>
+<footer>Android TV üçün<br>Sayt: <a href="https://wa.me/994777694957">behbudOFF</a></footer>
+</main>
+</body></html>
