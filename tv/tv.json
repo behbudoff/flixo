@@ -1,1 +1,9 @@
-{"versionCode": 109, "version": "1.9", "ru": "✓  Перемещение каналов\n✓  Часы, программа и рамка рядом со списком\n✓  Список светлее\n✓  Языки: English, Svenska, Türkçe\n✓  Маленький буфер по умолчанию\n✓  Новый значок Premium", "az": "✓  Kanalların yerini dəyişmək\n✓  Siyahının yanında saat, proqram və çərçivə\n✓  Siyahı daha açıqdır\n✓  Dillər: English, Svenska, Türkçe\n✓  Susmaya görə kiçik bufer\n✓  Yeni Premium nişanı", "en": "✓  Move channels\n✓  Clock, TV guide and a frame beside the list\n✓  Lighter list\n✓  Languages: English, Svenska, Türkçe\n✓  Small buffer by default\n✓  New Premium icon", "sv": "✓  Flytta kanaler\n✓  Klocka, tablå och ram bredvid listan\n✓  Ljusare lista\n✓  Språk: English, Svenska, Türkçe\n✓  Liten buffert som standard\n✓  Ny Premium-ikon", "tr": "✓  Kanalları taşıma\n✓  Listenin yanında saat, yayın akışı ve çerçeve\n✓  Daha açık liste\n✓  Diller: English, Svenska, Türkçe\n✓  Varsayılan küçük tampon\n✓  Yeni Premium simgesi"}
+{
+ "versionCode": 110,
+ "version": "1.10",
+ "ru": "✓ Золотой PREMIUM на значке и в меню\n✓ Логотип над списком\n✓ О программе: Telegram и список обновлений",
+ "az": "✓ Nişanda və menyuda qızılı PREMIUM\n✓ Siyahının üstündə loqo\n✓ Proqram haqqında: Telegram və yeniləmələr",
+ "en": "✓ Golden PREMIUM on the icon and menu\n✓ Logo above the list\n✓ About: Telegram and latest updates",
+ "sv": "✓ Gyllene PREMIUM på ikonen och i menyn\n✓ Logotyp ovanför listan\n✓ Om appen: Telegram och uppdateringar",
+ "tr": "✓ Simgede ve menüde altın PREMIUM\n✓ Listenin üstünde logo\n✓ Hakkında: Telegram ve güncellemeler"
+}
