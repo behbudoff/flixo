@@ -1,9 +1,9 @@
 {
- "versionCode": 122,
+ "versionCode": 123,
  "version": "1.11",
- "ru": "✓ Название под значком в лаунчере",
- "az": "✓ Launcher-də ikonun altındakı ad",
- "en": "✓ App name under the launcher icon",
- "sv": "✓ Appnamnet under ikonen",
- "tr": "✓ Simgenin altındaki uygulama adı"
+ "ru": "✓ Два канала на одном экране\n✓ Скрытие и сортировка каналов: долгое OK\n✓ Новый вид Free",
+ "az": "✓ Bir ekranda iki kanal\n✓ Kanalları gizlətmək və düzmək: uzun OK\n✓ Free-nin yeni görünüşü",
+ "en": "✓ Two channels on one screen\n✓ Hide and sort channels: long OK\n✓ New Free look",
+ "sv": "✓ Två kanaler på en skärm\n✓ Dölj och sortera kanaler: håll OK\n✓ Nytt utseende för Free",
+ "tr": "✓ Tek ekranda iki kanal\n✓ Kanalları gizleme ve sıralama: uzun OK\n✓ Yeni Free görünümü"
 }
