@@ -1,9 +1,9 @@
 {
- "versionCode": 121,
+ "versionCode": 122,
  "version": "1.11",
- "ru": "✓ Premium по коду телевизора: раздел ★ Premium в настройках",
- "az": "✓ Televizor kodu ilə Premium: parametrlərdə ★ Premium",
- "en": "✓ Premium by TV code: ★ Premium in settings",
- "sv": "✓ Premium med tv-kod: ★ Premium i inställningarna",
- "tr": "✓ TV koduyla Premium: ayarlarda ★ Premium"
+ "ru": "✓ Название под значком в лаунчере",
+ "az": "✓ Launcher-də ikonun altındakı ad",
+ "en": "✓ App name under the launcher icon",
+ "sv": "✓ Appnamnet under ikonen",
+ "tr": "✓ Simgenin altındaki uygulama adı"
 }
