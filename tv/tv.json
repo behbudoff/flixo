@@ -1,9 +1,9 @@
 {
- "versionCode": 110,
- "version": "1.10",
- "ru": "✓ Золотой PREMIUM на значке и в меню\n✓ Логотип над списком\n✓ О программе: Telegram и список обновлений",
- "az": "✓ Nişanda və menyuda qızılı PREMIUM\n✓ Siyahının üstündə loqo\n✓ Proqram haqqında: Telegram və yeniləmələr",
- "en": "✓ Golden PREMIUM on the icon and menu\n✓ Logo above the list\n✓ About: Telegram and latest updates",
- "sv": "✓ Gyllene PREMIUM på ikonen och i menyn\n✓ Logotyp ovanför listan\n✓ Om appen: Telegram och uppdateringar",
- "tr": "✓ Simgede ve menüde altın PREMIUM\n✓ Listenin üstünde logo\n✓ Hakkında: Telegram ve güncellemeler"
+ "versionCode": 111,
+ "version": "1.11",
+ "ru": "✓ Цвет списка на выбор, по умолчанию темнее\n✓ Размер шрифта\n✓ Золотой PREMIUM на значке и в меню\n✓ Логотип над списком\n✓ О программе: Telegram и список обновлений",
+ "az": "✓ Siyahı rəngi seçimi, standart daha tünd\n✓ Şriftin ölçüsü\n✓ Nişanda və menyuda qızılı PREMIUM\n✓ Siyahının üstündə loqo\n✓ Proqram haqqında: Telegram və yeniləmələr",
+ "en": "✓ Choose the list colour, darker by default\n✓ Font size\n✓ Golden PREMIUM on the icon and menu\n✓ Logo above the list\n✓ About: Telegram and latest updates",
+ "sv": "✓ Välj listfärg, mörkare som standard\n✓ Textstorlek\n✓ Gyllene PREMIUM på ikonen och i menyn\n✓ Logotyp ovanför listan\n✓ Om appen: Telegram och uppdateringar",
+ "tr": "✓ Liste rengi seçimi, varsayılan daha koyu\n✓ Yazı boyutu\n✓ Simgede ve menüde altın PREMIUM\n✓ Listenin üstünde logo\n✓ Hakkında: Telegram ve güncellemeler"
 }
