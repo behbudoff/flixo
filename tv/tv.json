@@ -1,9 +1,9 @@
 {
- "versionCode": 120,
+ "versionCode": 121,
  "version": "1.11",
- "ru": "✓ Тестовый просмотр Free-версии в настройках",
- "az": "✓ Parametrlərdə Free versiyaya test baxışı",
- "en": "✓ Try the Free version from settings",
- "sv": "✓ Testa Free-versionen i inställningarna",
- "tr": "✓ Ayarlardan Free sürümü deneme"
+ "ru": "✓ Premium по коду телевизора: раздел ★ Premium в настройках",
+ "az": "✓ Televizor kodu ilə Premium: parametrlərdə ★ Premium",
+ "en": "✓ Premium by TV code: ★ Premium in settings",
+ "sv": "✓ Premium med tv-kod: ★ Premium i inställningarna",
+ "tr": "✓ TV koduyla Premium: ayarlarda ★ Premium"
 }
