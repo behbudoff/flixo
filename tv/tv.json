@@ -1,9 +1,9 @@
 {
- "versionCode": 123,
+ "versionCode": 124,
  "version": "1.11",
- "ru": "✓ Два канала на одном экране\n✓ Скрытие и сортировка каналов: долгое OK\n✓ Новый вид Free",
- "az": "✓ Bir ekranda iki kanal\n✓ Kanalları gizlətmək və düzmək: uzun OK\n✓ Free-nin yeni görünüşü",
- "en": "✓ Two channels on one screen\n✓ Hide and sort channels: long OK\n✓ New Free look",
- "sv": "✓ Två kanaler på en skärm\n✓ Dölj och sortera kanaler: håll OK\n✓ Nytt utseende för Free",
- "tr": "✓ Tek ekranda iki kanal\n✓ Kanalları gizleme ve sıralama: uzun OK\n✓ Yeni Free görünümü"
+ "ru": "✓ Цены в окне ★ Premium\n✓ Два канала на одном экране\n✓ Скрытие и сортировка каналов: долгое OK\n✓ Новый вид Free",
+ "az": "✓ ★ Premium pəncərəsində qiymətlər\n✓ Bir ekranda iki kanal\n✓ Kanalları gizlətmək və düzmək: uzun OK\n✓ Free-nin yeni görünüşü",
+ "en": "✓ Prices in the ★ Premium window\n✓ Two channels on one screen\n✓ Hide and sort channels: long OK\n✓ New Free look",
+ "sv": "✓ Priser i fönstret ★ Premium\n✓ Två kanaler på en skärm\n✓ Dölj och sortera kanaler: håll OK\n✓ Nytt utseende för Free",
+ "tr": "✓ ★ Premium penceresinde fiyatlar\n✓ Tek ekranda iki kanal\n✓ Kanalları gizleme ve sıralama: uzun OK\n✓ Yeni Free görünümü"
 }
